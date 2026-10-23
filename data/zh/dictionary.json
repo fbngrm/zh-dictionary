@@ -2438,7 +2438,7 @@
   "一把手": {
     "part_of_speech": "noun",
     "pinyin": "yībǎshǒu",
-    "translation": "working hand; member of a work team; participant, the boss (short form of 手)",
+    "translation": "working hand; member of a work team; participant; the boss (short form of 第一把手)",
     "hsk": {
       "hsk3": 7
     }
@@ -10119,9 +10119,9 @@
   },
   "丰满": {
     "part_of_speech": "adjective",
-    "pinyin": "Fēngmǎn",
+    "pinyin": "fēngmǎn",
     "traditional": "豐滿",
-    "translation": "Fengman district of Jilin city 吉林市, Jilin province",
+    "translation": "plump; full; well developed",
     "hsk": {
       "hsk2": 6,
       "hsk3": 7,
@@ -14621,7 +14621,7 @@
     "part_of_speech": "measure word",
     "pinyin": "mǔ",
     "traditional": "畝",
-    "translation": "old variant of 亩",
+    "translation": "mu (Chinese unit of land area, 1/15 hectare or about 667 square meters)",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -20479,7 +20479,7 @@
     "part_of_speech": "noun",
     "pinyin": "shǐguǎn",
     "traditional": "使館",
-    "translation": "embassy",
+    "translation": "embassy; diplomatic mission",
     "hsk": {
       "hsk3_2025": 4
     }
@@ -21115,9 +21115,9 @@
     }
   },
   "俊": {
-    "part_of_speech": "noun",
+    "part_of_speech": "adjective",
     "pinyin": "jùn",
-    "translation": "old variant of 俊",
+    "translation": "handsome; talented; smart; eminent",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -22281,7 +22281,7 @@
   "倔": {
     "part_of_speech": "adjective",
     "pinyin": "jué",
-    "translation": "used in 倔强",
+    "translation": "stubborn; obstinate; unbending",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -24099,6 +24099,9 @@
     {
       "part_of_speech": "noun",
       "pinyin": "xiōngdì",
+      "tags": [
+        "slang"
+      ],
       "translation": "bro; buddy; dude",
       "hsk": {
         "hsk2": 5,
@@ -24481,9 +24484,9 @@
   },
   "光泽": {
     "part_of_speech": "noun",
-    "pinyin": "Guāngzé",
+    "pinyin": "guāngzé",
     "traditional": "光澤",
-    "translation": "Guangze county in Nanping 平 Fujian",
+    "translation": "luster; gloss",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -30137,7 +30140,7 @@
     "part_of_speech": "adjective",
     "pinyin": "xiōnghěn",
     "traditional": "兇狠",
-    "translation": "variant of 狠",
+    "translation": "fierce and malicious; vicious; cruel",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -35357,7 +35360,7 @@
   "劫": {
     "part_of_speech": "verb",
     "pinyin": "jié",
-    "translation": "variant of 劫",
+    "translation": "to rob; to plunder; to coerce; calamity",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -35721,7 +35724,7 @@
   "勺": {
     "part_of_speech": "measure word",
     "pinyin": "sháo",
-    "translation": "spoon, ladle, abbr. for 勺, centiliter (unit of volume)",
+    "translation": "spoon; ladle; abbr. for 公勺, centiliter (unit of volume)",
     "hsk": {
       "hsk3": 6
     }
@@ -42436,12 +42439,13 @@
     }
   },
   "口哨儿": {
+    "part_of_speech": "noun",
     "pinyin": "kǒushàor",
-    "translation": "",
-    "source": "HSK 2025 syllabus",
+    "translation": "whistle",
     "hsk": {
       "hsk3_2025": 7
-    }
+    },
+    "source": "HSK 2025 syllabus"
   },
   "口嗨": {
     "part_of_speech": "verb",
@@ -46550,7 +46554,7 @@
     "part_of_speech": "verb",
     "pinyin": "qǐméng",
     "traditional": "啟蒙",
-    "translation": "variant of 启蒙, to instruct the young",
+    "translation": "to enlighten; to instruct the young; to free sb from ignorance",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -47880,7 +47884,7 @@
     {
       "part_of_speech": "pronoun",
       "pinyin": "zán",
-      "translation": "variant of 咱",
+      "translation": "I or me; we (including both the speaker and the person spoken to)",
       "hsk": {
         "hsk3": 2
       }
@@ -49166,8 +49170,8 @@
   },
   "商城": {
     "part_of_speech": "noun",
-    "pinyin": "Shāngchéng",
-    "translation": "see 商城县",
+    "pinyin": "shāngchéng",
+    "translation": "shopping center; department store",
     "hsk": {
       "hsk3": 6
     }
@@ -59186,8 +59190,8 @@
   },
   "太平": {
     "part_of_speech": "adjective",
-    "pinyin": "Tàipíng",
-    "translation": "place name",
+    "pinyin": "tàipíng",
+    "translation": "peaceful; peace and security",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -62087,6 +62091,9 @@
     {
       "part_of_speech": "noun",
       "pinyin": "jiěmèi",
+      "tags": [
+        "slang"
+      ],
       "translation": "girl; gal pal (term of address among women)",
       "hsk": {
         "hsk3": 4,
@@ -62348,7 +62355,7 @@
     "part_of_speech": "verb",
     "pinyin": "wēishè",
     "traditional": "威懾",
-    "translation": "to cower by military force, deterrence",
+    "translation": "to deter; to intimidate; deterrence",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -66379,7 +66386,7 @@
     "part_of_speech": "noun",
     "pinyin": "jiāhuo",
     "traditional": "傢伙",
-    "translation": "variant of 伙",
+    "translation": "(coll.) guy; chap; tool; weapon",
     "hsk": {
       "hsk2": 6,
       "hsk3": 7,
@@ -68617,8 +68624,8 @@
   },
   "小康": {
     "part_of_speech": "noun",
-    "pinyin": "Xiǎokāng",
-    "translation": "Xiaokang, a Confucian near-ideal state of society, second only to Datong 同",
+    "pinyin": "xiǎokāng",
+    "translation": "moderately affluent; well-off; a period of peace and prosperity",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -73775,7 +73782,7 @@
     "part_of_speech": "verb",
     "pinyin": "gànmá",
     "traditional": "幹嗎",
-    "translation": "see 干嘛",
+    "translation": "what are you doing?; whatever for?; why on earth?",
     "hsk": {
       "hsk3": 3
     }
@@ -75586,7 +75593,7 @@
     "part_of_speech": "noun",
     "pinyin": "dǐyùn",
     "traditional": "底蘊",
-    "translation": "heritage, substance",
+    "translation": "heritage; substance; inner depth",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -83098,7 +83105,7 @@
     "part_of_speech": "adjective",
     "pinyin": "èliè",
     "traditional": "惡劣",
-    "translation": "harsh; bad;恶劣",
+    "translation": "harsh; bad; vile",
     "hsk": {
       "hsk2": 5,
       "hsk3": 7,
@@ -89438,7 +89445,7 @@
     "part_of_speech": "phrase",
     "pinyin": "yìyángdùncuò",
     "traditional": "抑揚頓挫",
-    "translation": "see 顿挫抑扬",
+    "translation": "cadence; modulation (of voice or rhythm)",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -91800,7 +91807,7 @@
     "part_of_speech": "verb",
     "pinyin": "nǐ",
     "traditional": "擬",
-    "translation": "doubtful, suspicious, variant of 拟",
+    "translation": "to plan to; to draft (a plan); to imitate; to compare",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -93261,9 +93268,9 @@
   },
   "振兴": {
     "part_of_speech": "verb",
-    "pinyin": "Zhènxīng",
+    "pinyin": "zhènxīng",
     "traditional": "振興",
-    "translation": "Zhengxing district of Dandong city 丹东市, Liaoning",
+    "translation": "to revive; to revitalize; to invigorate",
     "hsk": {
       "hsk2": 6,
       "hsk3": 7,
@@ -98690,7 +98697,7 @@
   "效仿": {
     "part_of_speech": "verb",
     "pinyin": "xiàofǎng",
-    "translation": "see 仿效",
+    "translation": "to imitate; to follow the example of",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -101827,7 +101834,7 @@
     "part_of_speech": "verb",
     "pinyin": "wúkěhòufēi",
     "traditional": "無可厚非",
-    "translation": "see 非",
+    "translation": "not to be censured too strictly; understandable; excusable",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -103944,7 +103951,7 @@
     "part_of_speech": "verb",
     "pinyin": "yìyú",
     "traditional": "易於",
-    "translation": "to be easy to",
+    "translation": "to be easy to; to be prone to",
     "hsk": {
       "hsk3_2025": 6
     }
@@ -109704,10 +109711,10 @@
     }
   },
   "构造": {
-    "part_of_speech": "verb",
+    "part_of_speech": "noun",
     "pinyin": "gòuzào",
     "traditional": "構造",
-    "translation": "to construct, to build",
+    "translation": "structure; composition",
     "hsk": {
       "hsk3": 4,
       "hsk3_2025": 6
@@ -115854,7 +115861,7 @@
     "part_of_speech": "adjective",
     "pinyin": "shuǐlínglíng",
     "traditional": "水靈靈",
-    "translation": "see 水灵",
+    "translation": "(of fruit etc) fresh; (of a person) full of life; (of eyes) moist and bright",
     "hsk": {
       "hsk3": 7
     }
@@ -118946,7 +118953,7 @@
   "泰斗": {
     "part_of_speech": "noun",
     "pinyin": "tàidǒu",
-    "translation": "(abbr. for 斗) distinguished figure, doyen, revered authority",
+    "translation": "distinguished figure; doyen; revered authority (abbr. for 泰山北斗)",
     "hsk": {
       "hsk2": 6,
       "hsk3": 7,
@@ -121529,7 +121536,7 @@
   "淡季": {
     "part_of_speech": "noun",
     "pinyin": "dànjì",
-    "translation": "off season, slow business season, see also 季",
+    "translation": "off season; slow business season; see also 旺季",
     "hsk": {
       "hsk2": 6,
       "hsk3": 7,
@@ -122863,9 +122870,9 @@
   },
   "温泉": {
     "part_of_speech": "noun",
-    "pinyin": "Wēnquán",
+    "pinyin": "wēnquán",
     "traditional": "溫泉",
-    "translation": "Arishang Nahiyisi or Wenquan county in Börtala Mongol autonomous prefecture 博尔塔拉蒙古自治州, Xinjiang",
+    "translation": "hot spring",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -124989,7 +124996,7 @@
   "火暴": {
     "part_of_speech": "adjective",
     "pinyin": "huǒbào",
-    "translation": "variant of 爆",
+    "translation": "fiery (temper); popular; flourishing; lively",
     "hsk": {
       "hsk3": 7
     }
@@ -129119,7 +129126,7 @@
     "part_of_speech": "noun",
     "pinyin": "zhuàngyuán",
     "traditional": "狀元",
-    "translation": "top scorer in the palace examination (highest rank of the Imperial examination system), see 眼 and 花, top scorer in college entrance examination 考",
+    "translation": "top scorer in the palace examination (highest rank of the Imperial examination system); top scorer in the college entrance examination 高考; (fig.) the most outstanding person in a field",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -131583,7 +131590,7 @@
   "瓦": {
     "part_of_speech": "noun",
     "pinyin": "wǎ",
-    "translation": "roof tile, abbr. for 特",
+    "translation": "roof tile; abbr. for 瓦特 (watt)",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -135252,7 +135259,7 @@
     "part_of_speech": "noun",
     "pinyin": "bǎihuò",
     "traditional": "百貨",
-    "translation": "department store",
+    "translation": "general merchandise",
     "hsk": {
       "hsk3": 4,
       "hsk3_2025": 6
@@ -135863,7 +135870,7 @@
     "part_of_speech": "verb",
     "pinyin": "dàobǎn",
     "traditional": "盜版",
-    "translation": "pirated, illegal, see also 版",
+    "translation": "pirated; illegal; see also 正版",
     "hsk": {
       "hsk3": 6,
       "hsk3_2025": 7
@@ -140556,6 +140563,9 @@
     {
       "part_of_speech": "adjective",
       "pinyin": "shénjīng",
+      "tags": [
+        "slang"
+      ],
       "traditional": "神經",
       "translation": "crazy; nuts",
       "hsk": {
@@ -143258,7 +143268,7 @@
   "立功": {
     "part_of_speech": "verb",
     "pinyin": "lìgōng",
-    "translation": "to render meritorious service (one the three imperishables 朽), to make worthy contributions, to distinguish oneself",
+    "translation": "to render meritorious service (one of the three imperishables 三不朽); to make worthy contributions; to distinguish oneself",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -143298,7 +143308,7 @@
   "立方": {
     "part_of_speech": "measure word",
     "pinyin": "lìfāng",
-    "translation": "cube (math.), abbr. for 立方体, abbr. for 米",
+    "translation": "cube (math.); abbr. for 立方体; abbr. for 立方米 (cubic meter)",
     "hsk": {
       "hsk2": 5,
       "hsk3": 7,
@@ -145745,12 +145755,13 @@
     }
   },
   "精彩纷呈": {
+    "part_of_speech": "phrase",
     "pinyin": "jīngcǎi-fēnchéng",
-    "translation": "",
-    "source": "HSK 2025 syllabus",
+    "translation": "brilliant and varied; dazzling; spectacular",
     "hsk": {
       "hsk3_2025": 7
-    }
+    },
+    "source": "HSK 2025 syllabus"
   },
   "精心": {
     "part_of_speech": "adverb",
@@ -146097,7 +146108,7 @@
       "坏",
       "烂"
     ],
-    "translation": "rotten;糟; in a mess; spoiled",
+    "translation": "rotten; in a mess; spoiled",
     "hsk": {
       "hsk3": 5,
       "hsk3_2025": 5
@@ -147221,7 +147232,7 @@
     "part_of_speech": "adjective",
     "pinyin": "chúnpǔ",
     "traditional": "純樸",
-    "translation": "variant of 淳朴",
+    "translation": "simple and honest; unsophisticated; guileless",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -151586,7 +151597,7 @@
     "part_of_speech": "noun",
     "pinyin": "lǎotóur",
     "traditional": "老頭兒",
-    "translation": "see 老头子",
+    "translation": "(coll.) old man; (said of an aging husband) my old man",
     "hsk": {
       "hsk3": 3
     }
@@ -155668,7 +155679,7 @@
   "自然而然": {
     "part_of_speech": "phrase",
     "pinyin": "zìránérrán",
-    "translation": "involuntary, automatically",
+    "translation": "naturally; as a matter of course",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -158511,7 +158522,7 @@
     "part_of_speech": "verb",
     "pinyin": "dàngyàng",
     "traditional": "盪漾",
-    "translation": "to ripple, to undulate, also written 荡漾",
+    "translation": "to ripple, to undulate",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -160898,7 +160909,7 @@
   "蠢": {
     "part_of_speech": "adjective",
     "pinyin": "chǔn",
-    "translation": "variant of 蠢, stupid",
+    "translation": "stupid; sluggish; clumsy",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -179818,7 +179829,7 @@
     "part_of_speech": "noun",
     "pinyin": "yíwù",
     "traditional": "遺物",
-    "translation": "remnant",
+    "translation": "personal effects (of the deceased); relics; remains",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -180570,7 +180581,7 @@
   "邪": {
     "part_of_speech": "adjective",
     "pinyin": "xié",
-    "translation": "old variant of 邪",
+    "translation": "evil; demonic; iniquitous; (coll.) strange, abnormal",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -183022,7 +183033,7 @@
     "part_of_speech": "noun",
     "pinyin": "gōu",
     "traditional": "鉤",
-    "translation": "variant of 钩",
+    "translation": "hook; check mark; to hook; to crochet",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -183257,7 +183268,7 @@
     "part_of_speech": "noun",
     "pinyin": "qiān",
     "traditional": "鉛",
-    "translation": "old variant of 铅",
+    "translation": "lead (chemistry)",
     "hsk": {
       "hsk3": 7
     }
@@ -183687,7 +183698,7 @@
     "part_of_speech": "verb",
     "pinyin": "xiù",
     "traditional": "鏽",
-    "translation": "variant of 锈",
+    "translation": "rust; to rust",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -183867,19 +183878,31 @@
     "traditional": "錫林郭勒盟",
     "translation": "Xilin Gol League"
   },
-  "锤": {
-    "part_of_speech": "verb",
-    "pinyin": "chuí",
-    "tags": [
-      "slang"
-    ],
-    "traditional": "錘",
-    "translation": "to expose; to confirm as true (evidence)",
-    "hsk": {
-      "hsk2": 6,
-      "hsk3_2025": 7
+  "锤": [
+    {
+      "part_of_speech": "noun",
+      "pinyin": "chuí",
+      "traditional": "錘",
+      "translation": "hammer; to hammer into shape",
+      "hsk": {
+        "hsk2": 6,
+        "hsk3_2025": 7
+      }
+    },
+    {
+      "part_of_speech": "verb",
+      "pinyin": "chuí",
+      "tags": [
+        "slang"
+      ],
+      "traditional": "錘",
+      "translation": "to expose; to confirm as true (evidence)",
+      "hsk": {
+        "hsk2": 6,
+        "hsk3_2025": 7
+      }
     }
-  },
+  ],
   "锤子": {
     "part_of_speech": "noun",
     "pinyin": "chuízi",
@@ -185103,7 +185126,7 @@
     "part_of_speech": "noun",
     "pinyin": "zhá",
     "traditional": "閘",
-    "translation": "old variant of 闸, sluice, lock (on waterway)",
+    "translation": "sluice; lock (on waterway); brake; electric switch",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -185336,7 +185359,7 @@
     "part_of_speech": "adjective",
     "pinyin": "kuò",
     "traditional": "闊",
-    "translation": "variant of 阔",
+    "translation": "rich; wide; broad",
     "hsk": {
       "hsk3": 6
     }
@@ -188136,7 +188159,7 @@
     "part_of_speech": "verb",
     "pinyin": "gù",
     "traditional": "僱",
-    "translation": "variant of 雇",
+    "translation": "to employ; to hire",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -193454,7 +193477,7 @@
     "part_of_speech": "verb",
     "pinyin": "tuó",
     "traditional": "馱",
-    "translation": "variant of 驮",
+    "translation": "to carry on one's back; to carry (a load) on a pack animal",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7
@@ -195275,7 +195298,7 @@
     "part_of_speech": "noun",
     "pinyin": "é",
     "traditional": "鵝",
-    "translation": "variant of 鹅",
+    "translation": "goose",
     "hsk": {
       "hsk3": 7,
       "hsk3_2025": 7

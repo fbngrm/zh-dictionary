@@ -18,7 +18,8 @@ Sources, hashes and pinned revisions are recorded in `meta.json`:
 
 Word datasets carry the same fields under `hsk`. Character levels are inferred
 from constituent words, not an official character syllabus. The two words absent
-from both original dictionaries have pinyin and level data but no English definition.
+from both original dictionaries have pinyin and level data; their English
+definitions were added by hand (精彩纷呈 from DeepSeek, 口哨儿 from 口哨).
 
 Rebuild: `node scripts/build-hsk.mjs --input-dir /path/to/complete-hsk-vocabulary
 --syllabus /path/to/hsk-3.0-all.json` (omit arguments to fetch pinned sources).
