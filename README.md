@@ -5,6 +5,8 @@ pinyin, traditional form and translation, plus a breakdown of each
 character: its reading in that word, meaning, radical, stroke count and
 decomposition into components.
 
+It powers the free [Chinese dictionary](https://doudou-chinese.com/dictionary.html) and tools on [DouDou Chinese](https://doudou-chinese.com/) and its apps [听听 TingTing](https://doudou-chinese.com/tingting.html) and [句式 Jushi](https://doudou-chinese.com/jushi.html).
+
 - Zero dependencies, plain ES module, TypeScript types included
 - Works in browsers, Node, React Native / Expo, Deno, Bun and any bundler
 - Code and data are separate: the code is MIT, and each dataset is a plain
